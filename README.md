@@ -5,3 +5,4 @@ A collection of my SQL queries and solution practiced on platform like HackerRan
 ** problem:**Query all columns for all American cities in the CITY table
 
 
+| 1 | Select All | `select_all.sql` | `SELECT *`, `FROM` |
