@@ -5,7 +5,20 @@ A collection of my SQL queries and solution practiced on platform like HackerRan
 ** problem:**Query all columns for all American cities in the CITY table
 
 
-| 1 | Select All | `select_all.sql` | `SELECT *`, `FROM` |
 
 
-| 2 | Select By ID | `select_by_id.sql` | `SELECT *`, `WHERE` |
+# SQL Coding Tracker
+
+This repository contains my daily SQL practice solutions from HackerRank.
+
+## Basic Select (`Basic_Select/`)
+
+| # | Problem Name | File Name | Concepts Used |
+|---|---|---|---|
+| 1 | Revising the Select Query I / II | `Revising_the_select_query` | `SELECT`, `WHERE` (Numeric filter) |
+| 2 | Select All | `select_all.sql` | `SELECT *`, `FROM` |
+| 3 | Select By ID | `select_by_id.sql` | `SELECT *`, `WHERE` |
+| 4 | Japanese Cities' Attributes | `japanese_cities_attributes.sql` | `SELECT *`, `WHERE` (String filter) |
+| 5 | Japanese Cities' Names | `japanese_cities_names.sql` | `SELECT`, `WHERE` |
+| 6 | Weather Observation Station 1 | `weather_observation_station_1.sql` | `SELECT` (Multiple columns) |
+| 7 | Weather Observation Station 3 | `weather_observation_station_3.sql` | `DISTINCT`, `WHERE` (`%` modulo) |
