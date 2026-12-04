@@ -6,3 +6,6 @@ A collection of my SQL queries and solution practiced on platform like HackerRan
 
 
 | 1 | Select All | `select_all.sql` | `SELECT *`, `FROM` |
+
+
+| 2 | Select By ID | `select_by_id.sql` | `SELECT *`, `WHERE` |
