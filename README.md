@@ -22,3 +22,6 @@ This repository contains my daily SQL practice solutions from HackerRank.
 | 5 | Japanese Cities' Names | `japanese_cities_names.sql` | `SELECT`, `WHERE` |
 | 6 | Weather Observation Station 1 | `weather_observation_station_1.sql` | `SELECT` (Multiple columns) |
 | 7 | Weather Observation Station 3 | `weather_observation_station_3.sql` | `DISTINCT`, `WHERE` (`%` modulo) |
+| 8 | Weather Observation Station 4 | `weather_observation_station_4.sql` | `COUNT`, `DISTINCT` |
+| 9 | Weather Observation Station 5 | `weather_observation_station_5.sql` | `LENGTH`, `ORDER BY`, `LIMIT` |
+
