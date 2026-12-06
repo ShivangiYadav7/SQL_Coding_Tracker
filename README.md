@@ -24,4 +24,4 @@ This repository contains my daily SQL practice solutions from HackerRank.
 | 7 | Weather Observation Station 3 | `weather_observation_station_3.sql` | `DISTINCT`, `WHERE` (`%` modulo) |
 | 8 | Weather Observation Station 4 | `weather_observation_station_4.sql` | `COUNT`, `DISTINCT` |
 | 9 | Weather Observation Station 5 | `weather_observation_station_5.sql` | `LENGTH`, `ORDER BY`, `LIMIT` |
-
+| 10 | Weather Observation Station 5 | `weather_observation_station_5.sql` | `LENGTH()`, `ORDER BY`, `LIMIT` |
