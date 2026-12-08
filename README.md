@@ -27,3 +27,5 @@ This repository contains my daily SQL practice solutions from HackerRank.
 | 10 | Weather Observation Station 5 | `weather_observation_station_5.sql` | `LENGTH()`, `ORDER BY`, `LIMIT` |
 | 11 | Weather Observation Station 6 | weather_observation_station_6.sql | DISTINCT , WHERE , REGEXP |
 | 12 | Weather Observation Station 7 | weather_observation_station_7.sql | DISTINCT , WHERE , REGEXP |
+| 13 | Weather Observation Station 8 | weather_observation_station_8.sql | DISTINCT , WHERE , REGEXP |
+| 14 | Weather Observation Station 9 | weather_observation_station_9.sql | DISTINCT , WHERE , NOT REGEXP |
