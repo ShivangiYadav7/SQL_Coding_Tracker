@@ -30,4 +30,5 @@ This repository contains my daily SQL practice solutions from HackerRank.
 | 13 | Weather Observation Station 8 | weather_observation_station_8.sql | DISTINCT , WHERE , REGEXP |
 | 14 | Weather Observation Station 9 | weather_observation_station_9.sql | DISTINCT , WHERE , NOT REGEXP |
 | 15 | Weather Observation Station 10 | weather_observation_station_10.sql | DISTINCT , WHERE , NOT REGEXP |
+| 16 | Weather Observation Station 11 | weather_observation_station_11.sql | DISTINCT , WHERE , NOT REGEXP |
 
