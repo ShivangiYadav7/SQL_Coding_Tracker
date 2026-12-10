@@ -32,4 +32,6 @@ This repository contains my daily SQL practice solutions from HackerRank.
 | 15 | Weather Observation Station 10 | weather_observation_station_10.sql | DISTINCT , WHERE , NOT REGEXP |
 | 16 | Weather Observation Station 11 | weather_observation_station_11.sql | DISTINCT , WHERE , NOT REGEXP |
 | 17 | Higher Than 75 Marks | higher_than_75_marks.sql | SELECT , WHERE , ORDER BY , RIGHT() |
+| 18 | Employee Names | employee_names.sql | SELECT , ORDER BY (ASC) |
+| 19 | Employee Salaries | employee_salaries.sql | SELECT , WHERE , AND , ORDER BY |
 
